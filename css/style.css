@@ -95,10 +95,6 @@ a{
     border-radius: 30px;
     color: #5935a4;
 }
-.menu_checkbox,
-.menu_button{
-    display: none;
-}
 .hero{
     position: relative;
     overflow: hidden;
